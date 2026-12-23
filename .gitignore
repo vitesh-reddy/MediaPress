@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build outputs
+client/dist/
+dist/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.local
+
+# Personal runtime data & legacy local folders
+server/data/
+server/thumbnails/
+server/compressed/
+server/uploads/
+
+# Temp & logs
+*.tmp
+*.log
+npm-debug.log*
+.mp-pull-*
+.press-pull-*
+
+# Local planning & reference files
+PLAN.md
+REQ.md
+UI_Skill.md
+source compressors/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

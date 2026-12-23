@@ -1,0 +1,18 @@
+{
+  "name": "mediapress",
+  "version": "1.0.0",
+  "description": "MediaPress — Local desktop media compressor (Electron + React + Sharp + FFmpeg)",
+  "main": "electron/main.cjs",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "npm run build && node scripts/launch-electron.mjs",
+    "launch": "node scripts/launch-electron.mjs",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "dev": "concurrently -n SERVER,CLIENT -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "electron": "^35.1.3"
+  }
+}
